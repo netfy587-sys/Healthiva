@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthiva | Everyday Balanced Eating, Hydration and Food Label Basics</title>
+<meta name="description" content="Healthiva is an independent reading space about everyday eating habits: building balanced plates, staying hydrated and reading food labels with confidence.">
+
+<!-- Google AdSense / Google Ads script: paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--green:#1F3B2D;--green2:#2F5A43;--lemon:#F4D03F;--lemon-l:#FEF7D6;--tom:#E4572E;--white:#fff;--text:#27352D;--muted:#5C6F62;--line:#E2E8D8;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Mulish',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.78;font-size:17.5px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--green2)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--tom);outline-offset:3px}
+h1,h2,h3{font-family:'DM Serif Text',Georgia,serif;font-weight:400;line-height:1.15;color:var(--green)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:780px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--green)}
+.brand span{font-family:'DM Serif Text',serif;font-size:1.7rem}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.94rem}
+nav a:hover{color:var(--tom)}
+.hero{background:var(--lemon-l);padding:66px 0 74px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5vw,4.1rem);margin-bottom:20px}
+.hero h1 em{color:var(--tom)}
+.hero p{color:var(--muted);font-size:1.13rem;max-width:530px;margin-bottom:30px}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:15px 30px;border-radius:50px;font-weight:700;transition:background .2s}
+.btn:hover{background:var(--tom)}
+.plate{width:100%;max-width:400px;margin:0 auto;display:block}
+section{padding:84px 0}
+.tint{background:var(--lemon-l)}
+.sec-head{max-width:700px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:14px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.intro h2{font-size:clamp(2rem,3.4vw,2.7rem)}
+.intro p{margin-bottom:20px;color:var(--muted)}
+.groups{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gp{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.gp img{width:100%;height:170px;object-fit:cover;background:#cfdcc0}
+.gp div{padding:22px 22px 26px}
+.gp h3{font-size:1.3rem;margin-bottom:8px}
+.gp p{font-size:.95rem;color:var(--muted);line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#cfdcc0}
+.pic img{width:100%;height:100%;min-height:440px;object-fit:cover}
+.split h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:18px}
+.split p{color:var(--muted);margin-bottom:18px}
+.water{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wt{background:var(--green);color:#D3E2D6;border-radius:var(--r);padding:32px 28px}
+.wt h3{color:var(--lemon);font-size:1.35rem;margin-bottom:10px}
+.wt p{font-size:.98rem}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);font-size:.97rem;vertical-align:top}
+th{background:var(--green);color:#fff;font-weight:700}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:700;color:var(--green)}
+.steps{list-style:none;counter-reset:s;max-width:800px}
+.steps li{counter-increment:s;position:relative;padding:0 0 28px 66px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--lemon);color:var(--green);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Text',serif;font-size:1.25rem}
+.steps h3{font-size:1.3rem;margin-bottom:4px}
+.steps p{color:var(--muted)}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.tips div{padding:20px 0 20px 42px;border-bottom:1px solid var(--line);position:relative}
+.tips div::before{content:"";position:absolute;left:4px;top:31px;width:14px;height:7px;border-left:3px solid var(--tom);border-bottom:3px solid var(--tom);transform:rotate(-45deg)}
+.tips h3{font-size:1.2rem;margin-bottom:4px}
+.tips p{color:var(--muted);font-size:.97rem}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#cfdcc0}
+.gal img{width:100%;height:270px;object-fit:cover}
+.gal figcaption{font-size:.92rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--green)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--tom)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:14px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--lemon-l);border:1px solid var(--line);border-left:5px solid var(--tom);border-radius:var(--r);padding:32px 36px}
+.disclaimer h3{font-size:1.4rem;margin-bottom:12px}
+.disclaimer p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+footer{background:var(--green);color:#B5C9BA;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:420px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.intro,.split{grid-template-columns:1fr;gap:36px}
+.plate{max-width:300px}
+.split.flip .pic{order:0}
+.groups{grid-template-columns:1fr 1fr}
+.water,.tips,.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:300px}
+section{padding:58px 0}
+}
+@media(max-width:560px){.groups{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Healthiva home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1F3B2D"/><path d="M20 30c-7-2-10-8-9-16 8 0 12 4 12 10" fill="#F4D03F"/><path d="M20 30c0-6 2-10 8-12" fill="none" stroke="#F4D03F" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Healthiva</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#groups">Food groups</a></li>
+        <li><a href="#water">Hydration</a></li>
+        <li><a href="#labels">Food labels</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Eating well, made <em>simple and kind</em>.</h1>
+      <p>Healthiva is an independent reading space about everyday eating habits. We explain how to build balanced plates, stay hydrated and read food labels, without strict rules or pressure.</p>
+      <a class="btn" href="#about">Start reading</a>
+    </div>
+    <svg class="plate" viewBox="0 0 400 400" role="img" aria-label="A plate divided into vegetables, grains, protein and fruit">
+      <circle cx="200" cy="200" r="190" fill="#fff" stroke="#E2E8D8" stroke-width="4"/>
+      <path d="M200 200L200 30A170 170 0 0 1 370 200Z" fill="#6FA26B"/>
+      <path d="M200 200L370 200A170 170 0 0 1 200 370Z" fill="#E7B65C"/>
+      <path d="M200 200L200 370A170 170 0 0 1 30 200Z" fill="#E4572E" opacity=".9"/>
+      <path d="M200 200L30 200A170 170 0 0 1 200 30Z" fill="#9B7EC8"/>
+      <g fill="#fff" font-family="Mulish,sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+        <text x="285" y="115">Vegetables</text><text x="290" y="290">Grains</text><text x="115" y="295">Protein</text><text x="112" y="115">Fruit</text>
+      </g>
+      <circle cx="200" cy="200" r="22" fill="#fff"/>
+    </svg>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap intro">
+    <h2>Why Healthiva exists</h2>
+    <div>
+      <p>Food advice is everywhere, and much of it is loud, conflicting and complicated. It is easy to end up confused about what a balanced meal looks like, or to feel guilty about ordinary choices.</p>
+      <p>Healthiva was created to bring a calmer voice. Each article explains one practical idea in plain language, such as how to combine foods on a plate, why drinking water matters or how to understand the numbers on a packet.</p>
+      <p>We do not sell foods, supplements or meal plans, and we do not give personal dietary or medical advice. Our goal is to share general, widely discussed ideas, so you can make choices that feel comfortable for you.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="groups" class="tint" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The building blocks of a balanced plate</h2>
+      <p>Many national guides describe food in groups. Variety across these groups is a common theme.</p>
+    </div>
+    <div class="groups">
+      <article class="gp"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Fresh vegetables at a market" loading="lazy"><div><h3>Vegetables</h3><p>Colourful and varied. They add fibre, texture and flavour to everyday meals.</p></div></article>
+      <article class="gp"><img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=600&q=80" alt="Assorted fresh fruit" loading="lazy"><div><h3>Fruit</h3><p>Whole fruit makes an easy snack or a sweet finish to a meal.</p></div></article>
+      <article class="gp"><img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=600&q=80" alt="Bowl of grains with toppings" loading="lazy"><div><h3>Grains</h3><p>Rice, bread, oats and other staples. Whole grain options are often encouraged.</p></div></article>
+      <article class="gp"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80" alt="Plated meal with protein and greens" loading="lazy"><div><h3>Protein foods</h3><p>Beans, lentils, eggs, fish, meat, nuts and dairy alternatives all appear in guides.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=900&q=80" alt="Colourful bowl of fresh food on a table" loading="lazy"></div>
+    <div>
+      <h2>Variety beats perfection</h2>
+      <p>No single food makes or breaks a diet. What most guides emphasise is variety over time: a range of colours, textures and food types across the week, not flawless choices at every meal.</p>
+      <p>A practical way to start is to look at one meal and ask what could be added rather than taken away. A handful of vegetables with lunch, a piece of fruit with breakfast or a different grain at dinner are small changes that are easy to keep.</p>
+      <p>Enjoyment matters as well. Food is also about culture, family and pleasure, and a relaxed relationship with eating is part of a healthy approach.</p>
+    </div>
+  </div>
+</section>
+
+<section id="water" class="tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Staying hydrated, simply</h2>
+      <p>Water supports many everyday body functions. Needs vary with weather, activity and individual factors.</p>
+    </div>
+    <div class="water">
+      <div class="wt"><h3>Keep it within reach</h3><p>A bottle or glass on your desk or bag makes drinking a natural habit rather than a task.</p></div>
+      <div class="wt"><h3>Pair it with routines</h3><p>A glass with each meal or after brushing your teeth helps it stick without much effort.</p></div>
+      <div class="wt"><h3>Notice your own signals</h3><p>Thirst, heat and activity all matter. Adjust to your body and your day, and ask a professional if unsure.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="labels">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Reading a food label</h2>
+      <p>Labels can look technical. Here is what common parts generally tell you.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Label part</th><th>What it shows</th><th>A helpful habit</th></tr></thead>
+        <tbody>
+          <tr><td>Serving size</td><td>The amount all the other numbers refer to</td><td>Check it first, since packs may hold several servings</td></tr>
+          <tr><td>Ingredients list</td><td>Contents in order, from the largest amount to the smallest</td><td>Short lists of familiar items are easy to understand</td></tr>
+          <tr><td>Nutrition table</td><td>Energy and nutrients per serving or per 100 g</td><td>Compare similar products using the same measure</td></tr>
+          <tr><td>Allergen information</td><td>Ingredients that commonly cause allergic reactions</td><td>Always read it carefully if allergies are a concern</td></tr>
+          <tr><td>Best before / use by</td><td>Guidance on quality and safety timing</td><td>Learn the difference and store food as directed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Building a meal in four steps</h2></div>
+    <ol class="steps">
+      <li><h3>Start with vegetables</h3><p>Fill a good part of your plate with whatever is in season or in your fridge.</p></li>
+      <li><h3>Add a grain or starchy food</h3><p>Rice, bread, potatoes or pasta make meals satisfying.</p></li>
+      <li><h3>Include a protein food</h3><p>Beans, eggs, fish, meat or other sources you enjoy.</p></li>
+      <li><h3>Finish with flavour</h3><p>Herbs, spices, citrus or a sauce make simple food taste good.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Small habits around food</h2></div>
+    <div class="tips">
+      <div><h3>Plan a little ahead</h3><p>Knowing roughly what you will eat makes shopping and cooking easier.</p></div>
+      <div><h3>Eat without rushing</h3><p>Taking time to sit and enjoy a meal is part of eating well.</p></div>
+      <div><h3>Keep easy options at hand</h3><p>Fruit, nuts or yogurt in the kitchen make simple snacks.</p></div>
+      <div><h3>Cook at home when you can</h3><p>It gives you more say over ingredients and flavours.</p></div>
+      <div><h3>Be kind to yourself</h3><p>One meal does not define your habits. Return to routine without guilt.</p></div>
+      <div><h3>Seek personal advice when needed</h3><p>A registered dietitian or doctor can guide you based on your own needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>From the table</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&fit=crop&w=700&q=80" alt="Fresh ingredients on a kitchen counter" loading="lazy"></div><figcaption>Fresh ingredients make simple meals shine.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?auto=format&fit=crop&w=700&q=80" alt="Healthy meal with vegetables" loading="lazy"></div><figcaption>Colour is an easy guide to variety.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=700&q=80" alt="Glass of water with lemon" loading="lazy"></div><figcaption>Water is a simple everyday habit.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq" class="tint">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Common questions</h2></div>
+    <details><summary>Does Healthiva sell food, supplements or diet plans?</summary><p>No. Healthiva is an informational website. We do not sell foods, supplements, meal plans or any other products or services, and we do not give personal dietary or medical advice.</p></details>
+    <details><summary>Do I need to follow a strict diet?</summary><p>Not necessarily. Most general guidance focuses on variety and balance, not strict rules. If you have specific needs or conditions, a qualified professional can advise you.</p></details>
+    <details><summary>How much water should I drink?</summary><p>It depends on your body, activity, climate and health. General guidance is available from national health organisations, and your healthcare provider can advise you personally.</p></details>
+    <details><summary>Are all processed foods bad?</summary><p>No. Processing covers many things, from frozen vegetables to ready meals. Reading labels and thinking about overall variety is more useful than labelling foods as good or bad.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Disclaimer</h3>
+      <p>The content on Healthiva is provided for general informational and educational purposes only. It is not medical, dietary or nutritional advice and is not intended to diagnose, treat, cure or prevent any condition. It should not replace the advice of a qualified healthcare professional or registered dietitian.</p>
+      <p>Individual needs differ, especially with allergies, medical conditions, pregnancy or specific life stages. Please consult a doctor or qualified professional before changing your diet. In an emergency, contact your local emergency services. Images are used for illustration only and do not represent or endorse any specific product, brand or service.</p>
+      <p>Healthiva does not sell products or services and makes no guarantees about results from applying the ideas shared here. Any decision you make is your own responsibility. Third-party advertising may appear on this site, and we are not responsible for the content of external advertisers.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Healthiva home">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#F4D03F"/><path d="M20 30c-7-2-10-8-9-16 8 0 12 4 12 10" fill="#1F3B2D"/><path d="M20 30c0-6 2-10 8-12" fill="none" stroke="#1F3B2D" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>Healthiva</span>
+        </a>
+        <p>An independent reading space about everyday eating habits, hydration and food labels.</p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Healthiva. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
